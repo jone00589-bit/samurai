@@ -1,0 +1,16 @@
+    .one{
+        color: black;
+        background-color: red;
+        padding:30px;
+        margin: 10px;
+        border-color:blue;
+        border-width: 30px;
+        border-style:solid;
+    }
+
+    img{
+        width: 1000px;
+    }
+    
+
+    
